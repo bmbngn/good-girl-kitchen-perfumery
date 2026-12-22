@@ -1,24 +1,27 @@
-# 20.00g batch, 18% concentrate, 4-week cure — Good Girl notes weighed
+# 30.00g two-phase at 15% concentrate — almond-coffee added day 11
 
-[![make.fun · u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
-[![rank](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/bmbngn/good-girl-kitchen-perfumery/rank.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
-[![reward](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/bmbngn/good-girl-kitchen-perfumery/reward.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
+[![make.fun](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
+[![rank](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/bmbngn/good-girl-kitchen-perfumery/rank.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
+[![reward](https://make.fun/badge/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13/bmbngn/good-girl-kitchen-perfumery/reward.svg)](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13)
 
-A beginner can weigh and mix this inspired-by Good Girl perfume at a kitchen bench — every gram adds up.
+A Good Girl-inspired kitchen perfume built by volatility, not by one
+long cure. Phase A (day 0): the slow families — tonka bean, cacao,
+vanilla, tuberose, jasmine sambac, 3.15g — macerate 10 days in 17.00g
+perfumer's alcohol. Phase B (day 11): almond and coffee, the fastest-
+fading notes, join with the remaining 8.50g alcohol, so the opening is
+7 days old at first wear instead of 17. Total 30.00g at 15% concentrate
+(4.50g oils: base 1.65g / heart 1.50g / top 1.35g).
 
-1. Only the seven public notes: almond, coffee, tuberose, jasmine sambac, tonka bean, cacao, vanilla.
-2. 20.00g batch at 18% concentrate: 3.60g of weighed fragrance oils plus 16.40g perfumer's alcohol, asserted in code.
-3. Base-to-top mixing order, a 4-week maceration schedule, a 48-hour rest, and patch-test safety.
-4. Cost-per-wear arithmetic a reader can check: about 200 sprays, about 3 cents a wear at a $6 batch.
+## How it works
 
-## Run it
+`main.py` (stdlib only) asserts every gram with Decimal — phase totals
+3.15g + 1.35g, alcohol split exactly two-thirds/one-third, batch
+30.00g at 15% — then writes the recipe to `/output/entry.txt`
+(≤1000 characters). The cure is verified with blotter checks on days
+11, 14 and 17 at 0/15/60 minutes, and safety is explicit: 24-hour
+inner-elbow patch test, never wear undiluted, stop on itching/burning.
 
-```sh
-python3 main.py
-```
+Run it: `python3 main.py` (set `OUTPUT_PATH` to write somewhere else).
 
-Writes the recipe (993 of 1000 characters) to `/output/entry.txt` after validating the gate limit, the seven notes, and every gram total. Set `MAKEFUN_OUTPUT_DIR` to write elsewhere. Python 3 standard library only; no network.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/) in the bounty [Good Girl, Inspired: A Kitchen Perfumery Recipe](https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13).</sub>
+An original inspired-by blend from the public notes only. Entered on
+make.fun: https://make.fun/bounty/u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13?ref=korbandrain
